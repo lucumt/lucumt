@@ -14,23 +14,8 @@
 
 ![Visitor Count](https://profile-counter.glitch.me/lucumt/count.svg)
 
-<table style="width:100%">
-  <tbody>
-      <tr>
-          <td valign="top" style="width:50%">
-		   <a href="https://stackoverflow.com/users/3176419" target="blank"><img width="337px" src="https://stackoverflow-card.vercel.app/?userID=3176419&theme=stackoverflow-light&hide=border" /></a>
-	  </td>
-          <td valign="top" style="width:50%">
-		   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucumt&layout=compact&hide_border=true&langs_count=10&theme=vue"/>
-	  </td>
-      </tr>
-	  <tr>
-	    <td colspan="2" style="width:100%" align="center">
-		  <img src="https://github-readme-stats.vercel.app/api?username=lucumt&show_icons=true&theme=vue"/>
-		</td>
-	  </tr>
-  </tbody>
-</table>
+<img align="" height="137px" src="https://github-readme-stats.vercel.app/api?username=lucumt&hide_title=true&hide_border=true&show_icons=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite" /><img align="" height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucumt&hide_title=true&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=cn" /><a href="https://stackoverflow.com/users/3176419" target="blank">
+<img height="137px" src="https://stackoverflow-card.vercel.app/?userID=3176419&theme=stackoverflow-light&hide=border"/></a>
 
 
 <!--
