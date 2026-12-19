@@ -14,7 +14,6 @@
 ![](https://img.shields.io/badge/skill-AI-success)
 
 <img align="" height="137px" src="https://github-readme-stats.vercel.app/api?username=lucumt&hide_title=true&hide_border=true&show_icons=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite" /><img align="" height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucumt&hide_title=true&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=cn" /><a href="https://stackoverflow.com/users/3176419" target="blank">
-<img height="137px" src="https://stackoverflow-card.vercel.app/?userID=3176419&theme=stackoverflow-light&hide=border"/></a>
 
 
 <!--
